@@ -1,4 +1,4 @@
-# How to Use PancakeOS 10 Beta
+# How to Use PancakeOS 10 Beta (Only Tablet)
 
 ## 1. Boot & Login (Lock Screen)
 1. When first opened, the system runs the **PancakeOS 10** boot sequence and transitions directly to the **Lock Screen**.
